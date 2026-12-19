@@ -5,6 +5,40 @@ All notable changes to gaem are documented here. This file follows [Keep a Chang
 > Releases prior to v0.1.4 (v0.1.0–v0.1.3) predate this changelog.
 > Their commit-level release notes live on the [Releases page](https://github.com/klp2/gaem-releases/releases).
 
+## [v0.22.0] - 2026-12-19
+
+### Added
+
+- Play in German, Spanish, French, Portuguese (Brazil or Portugal), Japanese or Simplified Chinese, under Settings. Japanese and Chinese are terminal-only, and the data-sharing screens stay in English for now.
+- Dungeon colors change with depth. Settings > Display > Dungeon colors > Terminal restores the old look.
+- Status effects have their own symbols on the map, HUD and character sheet.
+- New characters get short lessons for the basic actions.
+- Level-up, character creation and the character sheet say what each stat does.
+- Power Shot can drive an enemy onto your traps.
+- Weapon cards show rune damage.
+- A few new oddities are hidden in the dungeon.
+- [Windowed] Music and room tone on the first floor, footsteps, and new boss and combat sounds.
+- [Windowed] Text and tiles scale to your display, with manual zoom.
+
+### Changed
+
+- Walk into the merchant to trade. Standing nearby no longer opens the shop.
+- Frozen roots you in place, but you can still act. After a stun, shock or freeze you briefly resist the next one.
+- Inscribed gear sells for more.
+- Deeds appear as you make progress toward them.
+- Long messages wrap instead of being cut off.
+- Runs saved in this version can't be opened by older versions.
+
+### Fixed
+
+- Fireball, Ice Bolt, Meteor and Arrow Rain explode on the first enemy in their path.
+- Stun and Shock no longer waste your turn when you only start aiming.
+- The Frost armor Triune's freeze lasts into the attacker's next turn.
+- Teleport traps no longer drop you onto an enemy.
+- Missing or damaged run saves no longer block new runs.
+- One corrupt Pantheon record no longer resets all progress.
+- Feedback uploads no longer include the names of burned heirlooms.
+
 ## [v0.21.0] - 2026-10-11
 
 ### Changed
