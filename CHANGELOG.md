@@ -5,6 +5,46 @@ All notable changes to gaem are documented here. This file follows [Keep a Chang
 > Releases prior to v0.1.4 (v0.1.0–v0.1.3) predate this changelog.
 > Their commit-level release notes live on the [Releases page](https://github.com/klp2/gaem-releases/releases).
 
+## [v0.23.0] - 2026-12-25
+
+### Added
+
+- Shields are no longer imaginary. You now have two hands, and two-handed weapons need both.
+- There is a new 'ending' that is also a new beginning.
+- You may sometimes see familiar faces in shops now.
+- Settings > Color palette > Accessible gives higher contrast and simpler colors.
+- Examine shows more information and is easier to discover.
+- Character creation shows the stats your run will really start with, and remembers the last eight seeds in each World.
+- Ranger mastery: Lightfoot lets you step over your own traps.
+- [Windowed] The soundtrack now follows you below the first floor.
+- [Windowed] Japanese and Simplified Chinese are available, and you can choose between two fonts.
+
+### Changed
+
+- gaem now needs a window of at least 100x30. Anything smaller pauses the game until you enlarge it.
+- You choose which class skill to learn as you level up. Runs in progress keep the skills they had.
+- Two-handed weapons hit harder. Hammers can stun, and the Battle Axe and Fiend Slayer also hit a second enemy.
+- DEX, LCK and WIS are rebalanced.
+- Deep water has more fitting effects on you, and finally affects monsters too.
+- Dash stops in front of an enemy that survives it, instead of throwing you aside.
+- Rats, bats and other vermin wander until they notice you.
+- Forge inscriptions cost more.
+- 'Permanent' upgrade decay has changed. At low power there is none, and at medium power upkeep should hurt less than before. Once you have invested in many upgrade lines, it gets expensive.
+- The Dust Crown's boon gives +1 max HP per completed run, up to 5 per class, instead of +1 per hero in your Pantheon.
+- Seeds generate different worlds in this version.
+- Runs and Worlds saved in this version can't be opened by older versions.
+
+### Fixed
+
+- Set Trap no longer destroys the stairs, altar or forge you aim it at.
+- Rerolled shop stock keeps your discounts and surcharges.
+- A Phantom Step dodge no longer cuts War Cry or Last Stand short.
+- Losing a turn to Stun or Shock is now explained above the message log.
+- Damage totals count skills, traps and status effects.
+- Ascension deeds need a win, not just an attempt.
+- Some runs with a fused monster on the floor load again.
+- On Windows, backups can be deleted from the Storage page.
+
 ## [v0.22.0] - 2026-12-19
 
 ### Added
