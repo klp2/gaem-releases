@@ -5,6 +5,43 @@ All notable changes to gaem are documented here. This file follows [Keep a Chang
 > Releases prior to v0.1.4 (v0.1.0–v0.1.3) predate this changelog.
 > Their commit-level release notes live on the [Releases page](https://github.com/klp2/gaem-releases/releases).
 
+## [v0.24.0] - 2026-12-26
+
+### Added
+
+- FOV has been limited to 180 degrees, for players and monsters. Examine a monster to see what direction they are facing. An on map indication of directional facing is planned. ? in game will tell you the new controls.
+- You can only attack in front of you or to your sides. If something you hadn't seen hits you from behind, you can turn once for free with f before you act.
+- Monsters can't see behind themselves either. If they lose you, they go to where they last saw you and look around.
+- Hits from behind crit more often, for you and for them.
+- Steam is hard to see through, and thick steam hides everything beyond the next tile.
+- Skills have variants. At a level-up you can spend a skill pick to turn a skill you know into one of its two variants, or skip the pick.
+- Warriors start with Charge, a rush that ends in a hit.
+- Three new consumables: Mithridate cures what ails you, Choler trades defense for attack, and Squall blows adjacent enemies back.
+- Merchants sell something other than shields for your other hand.
+- More of your old heroes come back, and not only to shops. They are still dead though.
+- Certain rune combinations between your weapon and armor now work together. (Existing synergies were all on one item)
+- Pin, retire or forget heroes in the Pantheon, and choose under Settings whether a World keeps all of them.
+- The message log goes back to the start of a run, even after you save and resume.
+- Other stuff. Sometimes you need surprises.
+
+### Changed
+
+- Shield Bash is on key 8, needs a shield, works for every class and pushes the enemy back.
+- Most monsters stay near their own room. Wolves roam in packs and a few others roam alone, so resting can attract company.
+- Deeds no longer give bonuses or unlock anything. You keep the essence, shards and unlocks you already have, but a run in progress loses most of its deed bonuses.
+- Mutations open when you reach floor 15, Ascension when you win a run, and Chaos can be bought after a win at 6 or more skulls.
+- Items that used to need a deed can now be found by everyone.
+- A run holds the graves of at most five fallen heroes from each class.
+- Earthquake pushes enemies back.
+- Enter sends feedback straight from the editor. Tab removes or attaches the session log.
+- Seeds generate different worlds in this version.
+- Runs and Worlds saved in this version can't be opened by older versions.
+
+### Fixed
+
+- Shadow Step lands behind its target.
+- Older Worlds count finished runs from their local logs toward the Dust Crown's boon, so it can go up.
+
 ## [v0.23.0] - 2026-12-25
 
 ### Added
