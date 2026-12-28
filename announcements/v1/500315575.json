@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "generation": 1,
+  "delivery_id": 500315575,
+  "subject": "v0.25.0",
+  "source": "changelog-public-approved",
+  "body_sha256": "0a6926b2dbfe10894d6bb650c16d5d91a183e7ea912fbecccc24a047db3eab49",
+  "message_sha256": "105edd1cd09aa4cad98181d21dae62dc41bcde7417b22d27d37e549f5d68026d",
+  "state": "sending",
+  "attempt": "52218901434:1"
+}
