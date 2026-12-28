@@ -5,6 +5,28 @@ All notable changes to gaem are documented here. This file follows [Keep a Chang
 > Releases prior to v0.1.4 (v0.1.0–v0.1.3) predate this changelog.
 > Their commit-level release notes live on the [Releases page](https://github.com/klp2/gaem-releases/releases).
 
+## [v0.25.0] - 2026-12-27
+
+### Added
+
+- Spells are moar pretty! You can adjust just how pretty or remove animations altogether in Settings.
+- Tab will toggle showing monster facing on the map. But each mob needs to be examined once before its direction appears on the map. In the Windowed version, Tab can either work as a toggle or a quick display while you are holding it down.
+- You get some food! You get some food! Everybody gets some food! Not from our favorite show host this time, but everyone has suddenly figured out basic foraging skills. The Forager background did receive some decent compensation for losing its monopoly.
+- Not all food is good for you.
+
+### Changed
+
+- Mobs are a little smarter about how they handle Deep Water.
+
+### Fixed
+
+- A level-up or a small heal no longer brings you back after you drop to 0 HP.
+- If you try an older version of gaem and come back, the game restores your World or tells you how to.
+- The Ember Prophet's water penalty now counts deep water.
+- The forge shows every fragment you hold, even with a full pouch.
+- A vault altar no longer opens twice.
+- Map tiles and symbols no longer cover each other in terminals that draw some characters double-width.
+
 ## [v0.24.0] - 2026-12-26
 
 ### Added
