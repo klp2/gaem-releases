@@ -5,6 +5,17 @@ All notable changes to gaem are documented here. This file follows [Keep a Chang
 > Releases prior to v0.1.4 (v0.1.0–v0.1.3) predate this changelog.
 > Their commit-level release notes live on the [Releases page](https://github.com/klp2/gaem-releases/releases).
 
+## [v0.26.0] - 2026-12-28
+
+### Added
+
+- The message log [m] now has a Damage and Healing page, which shows more details about every change in the player's health.
+
+### Changed
+
+- Food fills you up about 15% more and heals slightly more, as a first attempt at balancing against the new movement and vision systems. The more powerful food will only show up reliably in a new game, but you may see it in an existing run as well.
+- A run you started in an older version only lists damage and healing from after you update.
+
 ## [v0.25.0] - 2026-12-27
 
 ### Added
