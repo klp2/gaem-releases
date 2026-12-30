@@ -1,11 +1,12 @@
 {
   "version": 1,
-  "generation": 1,
+  "generation": 2,
   "delivery_id": 503448666,
   "subject": "v0.27.0",
   "source": "changelog-public-approved",
   "body_sha256": "0858514fbbe8f705e3506e548d815e7d9f389e0ae00e4b88aefcc18537990450",
   "message_sha256": "cd9874ceb55a41247068e2cb8961e4e0f770b42a124ff8be7ede947d1e0971f2",
-  "state": "sending",
-  "attempt": "52683451917:1"
+  "state": "sent",
+  "attempt": "52683451917:1",
+  "message_id": "1587697300874993736"
 }
