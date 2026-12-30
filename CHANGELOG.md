@@ -5,6 +5,32 @@ All notable changes to gaem are documented here. This file follows [Keep a Chang
 > Releases prior to v0.1.4 (v0.1.0–v0.1.3) predate this changelog.
 > Their commit-level release notes live on the [Releases page](https://github.com/klp2/gaem-releases/releases).
 
+## [v0.27.0] - 2026-12-30
+
+### Added
+
+- Press M (uppercase) for a full-screen map of what you have seen on this floor.
+- Deep water has begun appearing in earlier levels. Foragers might find a use for it.
+- Forges can raise a rune already on your gear by one tier, or a matching Triune all at once. Press u.
+- [Windowed] Embervault, a tileset drawn for gaem, is under Settings > Graphics > Map tiles. It has its own fire and steam.
+- But wait, there's more! But wait! You'll have to discover it.
+
+### Changed
+
+- Most bosses should now be more formidable.
+- Last Stand and its variants no longer cost a turn. Blood Frenzy now spends all your MP on two turns of extra swings.
+- Seeds generate different worlds in this version.
+- Saved games created in this version can't be opened by older versions of gaem.
+
+### Fixed
+
+- Walls beside you show along their whole length. Before, all but the nearest tile stayed dark.
+- Famine, Glutton's Pact, Ascension 9 and the Crowned Worm drain hunger as fast as their text says, instead of double the amount stated.
+- The Arcane Surge omen raises skill damage for every class, not just Mages anymore.
+- You no longer sometimes arrive on floor 9 standing in lava. Hopefully.
+- The descriptions of Jackpot, Gilded Storm and Spell Surge say what they really do.
+- [Windowed] Holding f or z keeps you turning or strafing until you let go.
+
 ## [v0.26.0] - 2026-12-28
 
 ### Added
